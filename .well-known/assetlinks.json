@@ -1,8 +1,0 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.currymakesmenus.twa",
-        "sha256_cert_fingerprints": ["37:84:99:07:C7:4F:42:BD:65:93:36:9A:10:D0:32:26:69:7D:CC:B1:2B:5B:86:C7:60:F2:07:CB:F8:78:EC:AA"]
-      }
-    }]
